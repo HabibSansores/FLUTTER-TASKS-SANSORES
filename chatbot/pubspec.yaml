@@ -1,0 +1,25 @@
+name: loboguia_itm
+description: Asistente de admision ITM
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_ai_toolkit: ^0.6.0        # versión original
+  google_generative_ai: ^0.4.0      # regresa este
+  cupertino_icons: ^1.0.6
+  # firebase_ai, firebase_core  ← eliminar estas dos
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.jpeg
